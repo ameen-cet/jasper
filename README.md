@@ -171,15 +171,6 @@ iWER = 1 − WER (higher is better); FENSE and DATE are caption-quality scores.
 | wav2vec 2.0 | 94.4M | 1k | 0.00 | 0.26 | 0.00 | 0.54 | 0.43 | 0.25 |
 | **JASPER** | 94.4M | 2k | 0.27 | 0.35 | 0.81 | 0.61 | **0.46** | **0.50** |
 
-### Additional evaluation (8 tasks, accuracy %)
-
-A later re-evaluation of the same 2000 h JASPER encoder with layer-weighted, time-averaged embeddings and an MLP
-classifier, on a common set of folds and splits.
-
-| Model | ESC-50 | IEMOCAP | LibriCount | CREMA-D | US8k | GTZAN | SPCV2 | FMA-small | Avg |
-|---|---|---|---|---|---|---|---|---|---|
-| JASPER | 88.70 | 68.50 | 71.84 | 77.16 | 82.72 | 91.99 | 95.26 | 57.25 | 79.18 |
-
 ## Installation
 
 ```bash
