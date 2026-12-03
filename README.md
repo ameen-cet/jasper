@@ -189,7 +189,10 @@ pip install -r requirements.txt
 
 | Model | Pre-training data | Download |
 |---|---|---|
-| JASPER Base (94.4M) | 2000 h (1000 h LibriSpeech + 1000 h AudioSet) | OneDrive (link coming soon) |
+| JASPER Base (94.4M) | 2000 h (1000 h LibriSpeech + 1000 h AudioSet) | [OneDrive](https://indianinstituteofscience-my.sharepoint.com/:f:/g/personal/ameenudeenp_iisc_ac_in/IgBfUGJAghkPRZkYTeLLC2yLARJEn9jAF5c2mdodnD1xjY0?e=PTIzH4) (`jasper_base_2000h.pt`, 389 MB) |
+
+SHA-256 of `jasper_base_2000h.pt`: `79a0b6e3a7624304c9e3113606658933d1b2c74b6e61ba8c85068566bd095ae5`
+(check with `sha256sum jasper_base_2000h.pt`).
 
 ## Usage
 
