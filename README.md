@@ -1,6 +1,9 @@
 # JASPER: Joint Audio and Speech Pre-trained Encoder Representations
 
+[![SLT 2026](https://img.shields.io/badge/IEEE%20SLT-2026-blue.svg)](#citation)
 [![arXiv](https://img.shields.io/badge/arXiv-2609.27260-b31b1b.svg)](https://arxiv.org/abs/2609.27260)
+
+**Accepted at IEEE Spoken Language Technology Workshop (SLT) 2026.**
 
 **Geeth George\*, Ameenudeen P E\*, Hrishikesh H Pillai, Sriram Ganapathy**
 LEAP Laboratory, Department of Electrical Engineering, Indian Institute of Science, Bangalore, India
@@ -221,11 +224,12 @@ over time; for frame-level tasks (phoneme recognition, ASR) we use the frame-lev
 ## Citation
 
 ```bibtex
-@article{george2026jasper,
-  title   = {{JASPER}: Joint Audio and Speech Pre-trained Encoder Representations},
-  author  = {George, Geeth and P E, Ameenudeen and Pillai, Hrishikesh H and Ganapathy, Sriram},
-  journal = {arXiv preprint arXiv:2609.27260},
-  year    = {2026}
+@inproceedings{george2026jasper,
+  title     = {{JASPER}: Joint Audio and Speech Pre-trained Encoder Representations},
+  author    = {George, Geeth and P E, Ameenudeen and Pillai, Hrishikesh H and Ganapathy, Sriram},
+  booktitle = {Proceedings of the IEEE Spoken Language Technology Workshop (SLT)},
+  year      = {2026},
+  note      = {arXiv:2609.27260}
 }
 ```
 
